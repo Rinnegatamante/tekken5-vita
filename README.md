@@ -10,6 +10,8 @@ A native PS Vita port of the PSP version of **Tekken: Dark Resurrection** based 
 - 960x544 internal resolution with MSAA 2x for antialiasing.
 - HD textures pack bundled in the vpk (Thanks to **IxNineHash (X-9ⵌ)** and **ASKUT KRIMSON**).
 - Support for existing PSP saves in Adrenaline's default save folder.
+- Local and adhoc multiplayer (with adhoc mode supporting also PSP pairing).
+- Restored internal unused moves of Jinpachi (usually available on the PS3 version of the game).
 
 ## How to Install
 
@@ -23,7 +25,15 @@ You'll need your own uncompressed ISO of **Tekken: Dark Resurrection for PSP (Eu
 
 ## Changelog
 
-### v1.0
+### v.1.1
+
+- Added a local multiplayer mode to play on a single PSTV or a single PSVita with MiniVitaTV.
+- Implemented adhoc multiplayer. It should also work with PSP vanilla game pairing (untested though).
+- Added proper command list info for Jinpachi in the related view.
+- Restored Condemned Effigy, Inner Torment and Enma's Inferno moves for Jinpachi from internal unused data of the game.
+- Fixed a bug causing several effects to not show properly when using Jinpachi in human form.
+
+### v.1.0
 
 - Initial PS Vita release.
 
